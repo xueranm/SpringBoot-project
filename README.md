@@ -1,27 +1,21 @@
-# Order API · Spring Boot
+# MovieDB · 60-minute debugging lab
 
-Reference solution. Switch to the practice branch for six debugging exercises. [Compare the other framework](https://github.com/xueranm/Django-project/tree/main)
-
-## Local setup
-
-JDK 17 or 21 and Maven 3.8+. H2 resets on restart.
+Original single-user practice API. Local use only. Start one stack at a time. JDK 17, Maven 3.8+, H2 and Python 3 for HTTP tests.
 
 ~~~sh
-mvn test
-mvn -Dtest=OrderTests#partial test
-mvn spring-boot:run
+mvn -B package
+java -jar target/movies-1.jar
 ~~~
 
-Trace OrderTests → OrderController → OrderRepository → Order.
+In another terminal run **python3 check_api.py** from this folder. Tests reset demo entries 1 and 2. Stop the server before switching branches.
 
-## Contract
+## Acceptance criteria
 
-Local exercise only. No authentication. Use trailing slashes. GET /api/orders/ returns a newest-first JSON array, optionally filtered by ?status=pending or completed. POST returns 201 with an id. Product is required (1–100 characters), quantity a positive integer, price a nonnegative decimal string with two places. Status defaults to pending. Invalid data returns 400. GET and PATCH /api/orders/{id}/ return 200. PATCH preserves omitted fields. DELETE returns 204. Unknown ids return 404. Error bodies are framework-specific.
+1. GET /api/movies/?q=moon returns a JSON array of id, title and year sorted by id. Trim whitespace and ignore case for substring matching.
+2. Combine optional min_year and max_year with title. Include both endpoints (0–9999).
+3. Reject reversed or nonnumeric ranges with 400.
+4. POST /api/watchlist/999/ returns 404 for unknown movies.
+5. POST /api/watchlist/1/ returns 201, then GET /api/watchlist/ includes 1 in sorted ids. Repeat POST returns 409.
+6. DELETE /api/watchlist/1/ returns 204, then 404 if repeated. Never delete the movie itself.
 
-~~~sh
-url=http://127.0.0.1:8080/api/orders/
-curl -i -H 'Content-Type: application/json' -d '{"product":"Tea","quantity":2,"price":"1.50"}' "$url"
-curl -i "$url?status=pending"
-# Replace 1 with the returned id.
-curl -i -X PATCH -H 'Content-Type: application/json' -d '{"quantity":3}' "${url}1/"
-~~~
+Spend 5 minutes reproducing, 40 fixing and 15 checking edge cases. Keep the tests unchanged. Compare movie-solution after finishing.
