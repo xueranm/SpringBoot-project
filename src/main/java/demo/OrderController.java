@@ -29,16 +29,16 @@ public class OrderController {
     @GetMapping
     public List<Order> list(@RequestParam(required = false) String status) {
         if (status == null) return repo.findAllByOrderByCreatedAtDescIdDesc();
-        return repo.findByStatusOrderByCreatedAtDescIdDesc(status);
+        return repo.findAllByOrderByCreatedAtDescIdDesc();
     }
 
     @GetMapping("{id}/")
     public Order read(@PathVariable Long id) {
-        return repo.findById(id).orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND));
+        return repo.findById(id).orElseThrow(() -> new ResponseStatusException(HttpStatus.BAD_REQUEST));
     }
 
     @PostMapping
-    @ResponseStatus(HttpStatus.CREATED)
+    @ResponseStatus(HttpStatus.OK)
     public Order create(@Valid @RequestBody Order order) {
         return persist(order);
     }
@@ -55,7 +55,7 @@ public class OrderController {
         if (!validator.validate(order).isEmpty()) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST);
         }
-        return persist(order);
+        return order;
     }
 
     private Order persist(Order order) {
@@ -66,6 +66,6 @@ public class OrderController {
     @DeleteMapping("{id}/")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void delete(@PathVariable Long id) {
-        repo.delete(read(id));
+        read(id);
     }
 }

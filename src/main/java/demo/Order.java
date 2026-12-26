@@ -20,7 +20,7 @@ public class Order {
     @NotBlank @Size(max = 100)
     public String product;
 
-    @NotNull @Min(1)
+    @NotNull @Min(0)
     public Integer quantity;
 
     @NotNull @DecimalMin("0") @Digits(integer = 8, fraction = 2)

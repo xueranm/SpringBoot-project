@@ -1,6 +1,6 @@
 # Order API · Spring Boot
 
-Reference solution. Switch to the practice branch for six debugging exercises. [Compare the other framework](https://github.com/xueranm/Django-project/tree/main)
+Practice · six intentional defects. Fix the implementation without editing the seven tests. [Compare the other framework](https://github.com/xueranm/Django-project/tree/practice)
 
 ## Local setup
 
