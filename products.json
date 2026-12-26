@@ -1,0 +1,56 @@
+{
+  "tree": {
+    "all": [
+      "tech",
+      "books"
+    ],
+    "tech": [
+      "audio"
+    ]
+  },
+  "items": [
+    {
+      "id": 3,
+      "category": "audio",
+      "price": 10,
+      "regions": [
+        {
+          "code": "US"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "books",
+      "price": 10,
+      "regions": [
+        {
+          "code": "US"
+        },
+        {
+          "code": "CA"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "category": "tech",
+      "price": 20,
+      "regions": [
+        {
+          "code": "US"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "audio",
+      "price": 5,
+      "regions": [
+        {
+          "code": "CA"
+        }
+      ]
+    }
+  ]
+}

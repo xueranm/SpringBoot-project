@@ -1,0 +1,71 @@
+{
+  "tree": [
+    [
+      "find",
+      {
+        "category": "all",
+        "region": "US"
+      },
+      200,
+      [
+        2,
+        3,
+        1
+      ]
+    ]
+  ],
+  "region": [
+    [
+      "find",
+      {
+        "category": "all",
+        "region": " ca "
+      },
+      200,
+      [
+        4,
+        2
+      ]
+    ]
+  ],
+  "price": [
+    [
+      "find",
+      {
+        "category": "all",
+        "region": "US",
+        "maxPrice": "10"
+      },
+      200,
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "leaf": [
+    [
+      "find",
+      {
+        "category": "audio",
+        "region": "US"
+      },
+      200,
+      [
+        3
+      ]
+    ]
+  ],
+  "invalid": [
+    [
+      "find",
+      {
+        "category": "all",
+        "region": "US",
+        "maxPrice": "ten"
+      },
+      400,
+      null
+    ]
+  ]
+}

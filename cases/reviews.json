@@ -1,0 +1,146 @@
+{
+  "word": [
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "Hi, SpAm!",
+        "rating": 4,
+        "minute": 1
+      },
+      400
+    ]
+  ],
+  "substring": [
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "spammer",
+        "rating": 4,
+        "minute": 1
+      },
+      201
+    ]
+  ],
+  "rating": [
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 6,
+        "minute": 0
+      },
+      400
+    ]
+  ],
+  "limit": [
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 0
+      },
+      201
+    ],
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 1
+      },
+      201
+    ],
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 2
+      },
+      429
+    ]
+  ],
+  "expiry": [
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 0
+      },
+      201
+    ],
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 1
+      },
+      201
+    ],
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 60
+      },
+      201
+    ]
+  ],
+  "user": [
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 0
+      },
+      201
+    ],
+    [
+      "write",
+      {
+        "user": "u",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 1
+      },
+      201
+    ],
+    [
+      "write",
+      {
+        "user": "v",
+        "movie": 1,
+        "text": "fine",
+        "rating": 4,
+        "minute": 2
+      },
+      201
+    ]
+  ]
+}

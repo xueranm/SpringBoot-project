@@ -1,0 +1,145 @@
+{
+  "required": [
+    [
+      "create",
+      {
+        "title": "test"
+      },
+      400
+    ]
+  ],
+  "blank": [
+    [
+      "create",
+      {
+        "title": " ",
+        "team": "ENG"
+      },
+      400
+    ]
+  ],
+  "board": [
+    [
+      "create",
+      {
+        "title": "Build",
+        "team": "ENG"
+      },
+      201,
+      {
+        "title": "Build",
+        "team": "ENG",
+        "key": "ENG-1"
+      }
+    ],
+    [
+      "board",
+      {
+        "title": "Build",
+        "team": "ENG"
+      },
+      200,
+      [
+        {
+          "title": "Build",
+          "team": "ENG",
+          "key": "ENG-1"
+        }
+      ]
+    ]
+  ],
+  "sequence": [
+    [
+      "create",
+      {
+        "title": "Build",
+        "team": "ENG"
+      },
+      201,
+      {
+        "title": "Build",
+        "team": "ENG",
+        "key": "ENG-1"
+      }
+    ],
+    [
+      "create",
+      {
+        "title": "Build",
+        "team": "QA"
+      },
+      201,
+      {
+        "title": "Build",
+        "team": "QA",
+        "key": "QA-1"
+      }
+    ]
+  ],
+  "child": [
+    [
+      "create",
+      {
+        "title": "Build",
+        "team": "ENG"
+      },
+      201,
+      {
+        "title": "Build",
+        "team": "ENG",
+        "key": "ENG-1"
+      }
+    ],
+    [
+      "create",
+      {
+        "title": "Test",
+        "team": "ENG",
+        "parent": "ENG-1",
+        "labels": [
+          "qa"
+        ],
+        "assignee": "u"
+      },
+      201,
+      {
+        "title": "Test",
+        "team": "ENG",
+        "parent": "ENG-1",
+        "labels": [
+          "qa"
+        ],
+        "assignee": "u",
+        "key": "ENG-2"
+      }
+    ]
+  ],
+  "parent": [
+    [
+      "create",
+      {
+        "title": "Build",
+        "team": "ENG"
+      },
+      201,
+      {
+        "title": "Build",
+        "team": "ENG",
+        "key": "ENG-1"
+      }
+    ],
+    [
+      "create",
+      {
+        "title": "Test",
+        "team": "QA",
+        "parent": "ENG-1",
+        "labels": [
+          "qa"
+        ],
+        "assignee": "u"
+      },
+      400
+    ]
+  ]
+}
