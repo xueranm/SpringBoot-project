@@ -1,7 +1,5 @@
-.idea/
-.vscode/
-.DS_Store
-.venv/
-__pycache__/
-*.sqlite3
 target/
+.venv/
+*.sqlite3
+__pycache__/
+.idea/

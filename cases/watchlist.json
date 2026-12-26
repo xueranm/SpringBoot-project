@@ -1,0 +1,106 @@
+{
+  "save": [
+    [
+      "add",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      201
+    ],
+    [
+      "list",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      200,
+      [
+        1
+      ]
+    ]
+  ],
+  "duplicate": [
+    [
+      "add",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      201
+    ],
+    [
+      "add",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      400
+    ]
+  ],
+  "unknown": [
+    [
+      "add",
+      {
+        "user": "u",
+        "movie": 9
+      },
+      404
+    ]
+  ],
+  "missing": [
+    [
+      "remove",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      404
+    ]
+  ],
+  "delete": [
+    [
+      "add",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      201
+    ],
+    [
+      "remove",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      204
+    ],
+    [
+      "list",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      200,
+      []
+    ]
+  ],
+  "private": [
+    [
+      "add",
+      {
+        "user": "u",
+        "movie": 1
+      },
+      201
+    ],
+    [
+      "list",
+      {
+        "user": "v"
+      },
+      200,
+      []
+    ]
+  ]
+}

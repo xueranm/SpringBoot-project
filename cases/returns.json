@@ -1,0 +1,111 @@
+{
+  "category": [
+    [
+      "evaluate",
+      {
+        "category": "final",
+        "days": 1,
+        "linked": [],
+        "own": 0,
+        "value": 20
+      },
+      200,
+      {
+        "decision": "reject",
+        "reason": "category"
+      }
+    ]
+  ],
+  "late": [
+    [
+      "evaluate",
+      {
+        "category": "book",
+        "days": 31,
+        "linked": [],
+        "own": 0,
+        "value": 20
+      },
+      200,
+      {
+        "decision": "reject",
+        "reason": "late"
+      }
+    ]
+  ],
+  "boundary": [
+    [
+      "evaluate",
+      {
+        "category": "book",
+        "days": 30,
+        "linked": [],
+        "own": 0,
+        "value": 20
+      },
+      200,
+      {
+        "decision": "approve",
+        "reason": "risk",
+        "score": 0
+      }
+    ]
+  ],
+  "linked": [
+    [
+      "evaluate",
+      {
+        "category": "book",
+        "days": 1,
+        "linked": [
+          2,
+          2
+        ],
+        "own": 0,
+        "value": 20
+      },
+      200,
+      {
+        "decision": "review",
+        "reason": "risk",
+        "score": 40
+      }
+    ]
+  ],
+  "value": [
+    [
+      "evaluate",
+      {
+        "category": "book",
+        "days": 1,
+        "linked": [],
+        "own": 1,
+        "value": 500
+      },
+      200,
+      {
+        "decision": "review",
+        "reason": "risk",
+        "score": 40
+      }
+    ]
+  ],
+  "high": [
+    [
+      "evaluate",
+      {
+        "category": "book",
+        "days": 1,
+        "linked": [],
+        "own": 8,
+        "value": 20
+      },
+      200,
+      {
+        "decision": "reject",
+        "reason": "risk",
+        "score": 80
+      }
+    ]
+  ]
+}

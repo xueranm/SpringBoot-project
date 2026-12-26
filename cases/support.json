@@ -1,0 +1,119 @@
+{
+  "open": [
+    [
+      "open",
+      {
+        "title": "Bug"
+      },
+      201,
+      1
+    ],
+    [
+      "thread",
+      {
+        "ticket": 1
+      },
+      200,
+      []
+    ]
+  ],
+  "orphan": [
+    [
+      "reply",
+      {
+        "ticket": 1,
+        "text": "Fix"
+      },
+      404
+    ]
+  ],
+  "empty": [
+    [
+      "open",
+      {
+        "title": "Bug"
+      },
+      201,
+      1
+    ],
+    [
+      "reply",
+      {
+        "ticket": 1,
+        "text": " "
+      },
+      400
+    ]
+  ],
+  "thread": [
+    [
+      "open",
+      {
+        "title": "Bug"
+      },
+      201,
+      1
+    ],
+    [
+      "reply",
+      {
+        "ticket": 1,
+        "text": "Fix"
+      },
+      201
+    ],
+    [
+      "reply",
+      {
+        "ticket": 1,
+        "text": "Done"
+      },
+      201
+    ],
+    [
+      "thread",
+      {
+        "ticket": 1
+      },
+      200,
+      [
+        "Fix",
+        "Done"
+      ]
+    ]
+  ],
+  "isolation": [
+    [
+      "open",
+      {
+        "title": "Bug"
+      },
+      201,
+      1
+    ],
+    [
+      "reply",
+      {
+        "ticket": 1,
+        "text": "Fix"
+      },
+      201
+    ],
+    [
+      "open",
+      {
+        "title": "Other"
+      },
+      201,
+      2
+    ],
+    [
+      "thread",
+      {
+        "ticket": 2
+      },
+      200,
+      []
+    ]
+  ]
+}

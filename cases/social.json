@@ -1,0 +1,134 @@
+{
+  "persist": [
+    [
+      "follow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      201
+    ],
+    [
+      "following",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      200,
+      [
+        "Ada"
+      ]
+    ]
+  ],
+  "duplicate": [
+    [
+      "follow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      201
+    ],
+    [
+      "follow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      400
+    ]
+  ],
+  "missing": [
+    [
+      "unfollow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      404
+    ]
+  ],
+  "delete": [
+    [
+      "follow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      201
+    ],
+    [
+      "unfollow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      204
+    ],
+    [
+      "following",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      200,
+      []
+    ]
+  ],
+  "notice": [
+    [
+      "follow",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      201
+    ],
+    [
+      "publish",
+      {
+        "actor": "Ada",
+        "title": "Moon"
+      },
+      201
+    ],
+    [
+      "inbox",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      200,
+      [
+        "Moon"
+      ]
+    ]
+  ],
+  "audience": [
+    [
+      "follow",
+      {
+        "user": "u",
+        "actor": "Bo"
+      },
+      201
+    ],
+    [
+      "publish",
+      {
+        "actor": "Ada",
+        "title": "Moon"
+      },
+      201
+    ],
+    [
+      "inbox",
+      {
+        "user": "u",
+        "actor": "Ada"
+      },
+      200,
+      []
+    ]
+  ]
+}

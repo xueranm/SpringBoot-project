@@ -1,0 +1,101 @@
+{
+  "title": [
+    [
+      "find",
+      {
+        "q": " Moo ",
+        "scope": "title"
+      },
+      200,
+      [
+        1
+      ]
+    ]
+  ],
+  "celebs": [
+    [
+      "find",
+      {
+        "q": "moon",
+        "scope": "celebs"
+      },
+      200,
+      [
+        2
+      ]
+    ]
+  ],
+  "all": [
+    [
+      "find",
+      {
+        "q": "moon"
+      },
+      200,
+      [
+        1,
+        2
+      ]
+    ]
+  ],
+  "published": [
+    [
+      "find",
+      {},
+      200,
+      [
+        1,
+        2
+      ]
+    ]
+  ],
+  "combined": [
+    [
+      "find",
+      {
+        "genre": "Drama",
+        "director": "Bo"
+      },
+      200,
+      []
+    ]
+  ],
+  "writer": [
+    [
+      "find",
+      {
+        "writer": "Ada"
+      },
+      200,
+      [
+        2
+      ]
+    ]
+  ],
+  "year": [
+    [
+      "find",
+      {
+        "minYear": 2010,
+        "maxYear": 2010
+      },
+      200,
+      [
+        2
+      ]
+    ]
+  ],
+  "rating": [
+    [
+      "find",
+      {
+        "minRating": 8,
+        "maxRating": 8
+      },
+      200,
+      [
+        1
+      ]
+    ]
+  ]
+}

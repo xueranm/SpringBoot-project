@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "Moon Bay",
+    "celebs": "Ada",
+    "writer": "Bo",
+    "director": "Cam",
+    "genre": "Drama",
+    "year": 2000,
+    "rating": 8,
+    "published": true
+  },
+  {
+    "id": 2,
+    "title": "North",
+    "celebs": "Moon",
+    "writer": "Ada",
+    "director": "Bo",
+    "genre": "SciFi",
+    "year": 2010,
+    "rating": 7,
+    "published": true
+  },
+  {
+    "id": 3,
+    "title": "Moon",
+    "celebs": "Ada",
+    "writer": "Ada",
+    "director": "Bo",
+    "genre": "Drama",
+    "year": 2010,
+    "rating": 7,
+    "published": false
+  }
+]

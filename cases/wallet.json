@@ -1,0 +1,198 @@
+{
+  "self": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "u",
+        "amount": 60,
+        "due": 5,
+        "interval": 3
+      },
+      400
+    ]
+  ],
+  "amount": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "v",
+        "amount": 0,
+        "due": 5,
+        "interval": 3
+      },
+      400
+    ]
+  ],
+  "owner": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "v",
+        "amount": 60,
+        "due": 5,
+        "interval": 3
+      },
+      201
+    ],
+    [
+      "list",
+      {
+        "sender": "v"
+      },
+      200,
+      []
+    ]
+  ],
+  "early": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "v",
+        "amount": 60,
+        "due": 5,
+        "interval": 3
+      },
+      201
+    ],
+    [
+      "run",
+      {
+        "day": 4
+      },
+      200
+    ],
+    [
+      "ledger",
+      {},
+      200,
+      []
+    ]
+  ],
+  "due": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "v",
+        "amount": 60,
+        "due": 5,
+        "interval": 3
+      },
+      201
+    ],
+    [
+      "run",
+      {
+        "day": 5
+      },
+      200
+    ],
+    [
+      "ledger",
+      {},
+      200,
+      [
+        {
+          "sender": "u",
+          "receiver": "v",
+          "amount": 60
+        }
+      ]
+    ],
+    [
+      "balance",
+      {
+        "user": "u"
+      },
+      200,
+      40
+    ],
+    [
+      "balance",
+      {
+        "user": "v"
+      },
+      200,
+      160
+    ]
+  ],
+  "advance": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "v",
+        "amount": 60,
+        "due": 5,
+        "interval": 3
+      },
+      201
+    ],
+    [
+      "run",
+      {
+        "day": 5
+      },
+      200
+    ],
+    [
+      "list",
+      {
+        "sender": "u"
+      },
+      200,
+      [
+        {
+          "sender": "u",
+          "receiver": "v",
+          "amount": 60,
+          "due": 8,
+          "interval": 3
+        }
+      ]
+    ]
+  ],
+  "funds": [
+    [
+      "schedule",
+      {
+        "sender": "u",
+        "receiver": "v",
+        "amount": 60,
+        "due": 5,
+        "interval": 3
+      },
+      201
+    ],
+    [
+      "run",
+      {
+        "day": 5
+      },
+      200
+    ],
+    [
+      "run",
+      {
+        "day": 8
+      },
+      200
+    ],
+    [
+      "ledger",
+      {},
+      200,
+      [
+        {
+          "sender": "u",
+          "receiver": "v",
+          "amount": 60
+        }
+      ]
+    ]
+  ]
+}
